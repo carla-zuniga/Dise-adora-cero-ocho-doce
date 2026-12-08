@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ferona — Carla Zúñiga</title>
+  <meta name="description" content="Caso de estudio: identidad y sitio web para Ferona, marca de moda femenina.">
+  <link rel="stylesheet" href="style.css">
+  <script src="analytics.js"></script>
+</head>
+<body>
+
+  <!--
+  ═══════════════════════════════════════════════════════════
+  PLANTILLA DE PROYECTO
+  Para añadir un proyecto nuevo:
+   1. Duplica este archivo → proyecto-nombre.html
+   2. Cambia título, datos (rol, año, etc.) y textos
+   3. Cambia las imágenes (src) y los textos alt
+   4. En index.html copia un bloque <a class="project">
+      y apunta su href a tu nuevo archivo
+   5. Actualiza el enlace "Siguiente proyecto" al final
+  Cada proyecto cuenta: reto → solución → identidad → resultado
+  ═══════════════════════════════════════════════════════════
+  -->
+
+  <header class="nav">
+    <div class="wrap">
+      <a href="index.html" class="brand">Carla Zúñiga<span>.</span></a>
+      <nav id="menu">
+        <ul>
+          <li><a href="index.html#trabajos">Trabajos</a></li>
+          <li><a href="index.html#servicios">Servicios</a></li>
+          <li><a href="index.html#sobre-mi">Sobre mí</a></li>
+          <li><a href="index.html#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" type="button" aria-label="Menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ENCABEZADO -->
+    <section class="case-hero">
+      <div class="wrap">
+        <a href="index.html#trabajos" class="back">← Todos los trabajos</a>
+        <h1>Ferona</h1>
+        <p class="case-intro">
+          Identidad visual y sitio web para una tienda en línea de moda femenina que celebra la autenticidad y la elegancia cotidiana, construido por completo en HTML y CSS.
+        </p>
+        <dl class="case-facts">
+          <div><dt>Rol</dt><dd>Diseño de marca y web</dd></div>
+          <div><dt>Año</dt><dd>2025</dd></div>
+          <div><dt>Disciplinas</dt><dd>Identidad visual, UI, maquetación</dd></div>
+          <div><dt>Entregables</dt><dd>Logo en SVG, sitio web, paleta y tipografía</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- VITRINA INTERACTIVA: el sitio real, funcionando dentro del portafolio -->
+    <section class="showcase">
+      <div class="wrap">
+        <div class="stage" id="stage">
+          <div class="browser" id="browser">
+            <div class="browser-bar">
+              <div class="dots"><i></i><i></i><i></i></div>
+              <div class="url">ferona.cl</div>
+            </div>
+            <div class="browser-body" id="browserBody">
+              <iframe id="siteFrame" src="ferona/index.html" title="Sitio web de Ferona" loading="lazy"></iframe>
+              <button class="activate" id="activate" type="button"><span>Explorar el sitio</span></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="showcase-tools">
+          <div class="chips" id="chips">
+            <span>Ir a:</span>
+            <button class="chip" data-target=".header">Portada</button>
+            <button class="chip" data-target=".highlight-section">Esencia</button>
+            <button class="chip" data-target=".featured">Destacados</button>
+            <button class="chip" data-target=".footer">Pie de página</button>
+          </div>
+          <a href="ferona/index.html" target="_blank" rel="noopener" class="link-arrow">Abrir el sitio completo ↗</a>
+        </div>
+
+        <div class="notes">
+          <div>
+            <b>Mensaje directo</b>
+            <p>La portada abre con una frase corta, «Tú estilo, Ferona», y un solo botón hacia las tendencias. La marca se entiende en segundos.</p>
+          </div>
+          <div>
+            <b>Foto como protagonista</b>
+            <p>Imágenes grandes, sombras suaves y textos breves. La tipografía sobria deja que las prendas sean lo primero que se ve.</p>
+          </div>
+          <div>
+            <b>Destacados a la vista</b>
+            <p>Tres prendas con nombre, descripción corta y un botón «Ver más», para llegar rápido a lo que interesa.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RETO -->
+    <section class="case-block">
+      <div class="wrap case-grid">
+        <div><span class="kicker">01</span><h2>El reto</h2></div>
+        <div>
+          <p>Ferona necesitaba una presencia que transmitiera elegancia natural y cercanía, y que se alejara de las tendencias pasajeras.</p>
+          <p>El objetivo era diseñar una tienda en línea atractiva y funcional que representara la identidad de la marca y comunicara con claridad su propuesta de valor. Además me propuse construirla solo con HTML y CSS, sin frameworks ni JavaScript, para controlar cada decisión visual.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOLUCIÓN -->
+    <section class="case-block">
+      <div class="wrap case-grid">
+        <div><span class="kicker">02</span><h2>La solución</h2></div>
+        <div>
+          <p>Un sitio limpio donde la fotografía es protagonista: portada con mensaje directo ("Tú estilo, Ferona"), una sección que presenta la esencia de la marca y una selección breve de prendas destacadas.</p>
+          <p>Una estética moderna con tipografía Poppins y una paleta sobria. El contenido se ordena en secciones con jerarquía clara: portada, esencia de la marca, destacados y un footer en cuatro columnas. El logo lo diseñé en Illustrator y lo integré como SVG, ajustando su tamaño para que se leyera bien sin dominar el header.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- IDENTIDAD -->
+    <section class="case-block">
+      <div class="wrap case-grid">
+        <div><span class="kicker">03</span><h2>Identidad</h2></div>
+        <div>
+          <p>Paleta y tipografía de la marca.</p>
+          <div class="swatches">
+            <div class="swatch"><i style="background:#ff6584"></i><b>Rosa Ferona</b><small>#FF6584</small></div>
+            <div class="swatch"><i style="background:#2a2b2f"></i><b>Grafito</b><small>#2A2B2F</small></div>
+            <div class="swatch"><i style="background:#FFFDFC"></i><b>Marfil</b><small>#FFFDFC</small></div>
+          </div>
+          <p class="type-sample poppins" style="margin-top:32px">Aa Poppins</p>
+          <p style="color:var(--muted);font-size:14px">Tipografía principal de la marca</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="case-block">
+      <div class="wrap">
+        <div class="gallery">
+          <figure class="wide">
+            <div class="thumb"><img src="imagenes/ferona-portada.jpg" alt="Portada de Ferona en blanco y negro con tres modelos"></div>
+            <figcaption>Portada: la imagen que abre el sitio</figcaption>
+          </figure>
+          <figure>
+            <div class="thumb"><img src="imagenes/ferona-esencia.jpg" alt="Traje crema con una rosa roja en la solapa"></div>
+            <figcaption>Esencia Ferona</figcaption>
+          </figure>
+          <figure>
+            <div class="thumb"><img src="imagenes/ferona-vestido.jpg" alt="Vestido midi blanco con sandalias de tacón"></div>
+            <figcaption>Vestido Aurora</figcaption>
+          </figure>
+          <figure>
+            <div class="thumb"><img src="imagenes/ferona-chaqueta.jpg" alt="Chaqueta burdeos entallada con abertura frontal"></div>
+            <figcaption>Chaqueta Iris</figcaption>
+          </figure>
+          <figure class="wide">
+            <div class="thumb"><img src="imagenes/ferona-urbano.jpg" alt="Blazer negro oversize, look urbano"></div>
+            <figcaption>Look urbano</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULTADO -->
+    <section class="case-block">
+      <div class="wrap case-grid">
+        <div><span class="kicker">04</span><h2>Resultado</h2></div>
+        <div>
+          <p>Un sitio de una página con identidad coherente, hecho íntegramente en HTML y CSS. Fue un proyecto de aprendizaje, así que no tiene métricas de uso.</p><p><b>Lo más difícil:</b> un carrusel sin JavaScript (probé con checked y label, y no lo logré), ajustar el logo SVG dentro del header y dejar el footer bien distribuido en columnas.</p><p><b>Lo más fluido:</b> la estructura semántica en HTML y los estilos de textos e imágenes.</p><p><b>Siguiente paso:</b> retomar el carrusel con CSS (scroll-snap) y agregar una versión móvil con media queries.</p>
+          <a href="ferona/index.html" class="link-arrow">Ver el sitio de Ferona</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIGUIENTE -->
+    <section class="next-project">
+      <div class="wrap">
+        <a href="proyecto-lapolar.html">
+          <span>Otro proyecto</span>
+          <strong>Rediseño e-commerce La Polar →</strong>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>© 2026 Carla Zúñiga</span>
+      <a href="mailto:carla.zunim@gmail.com">carla.zunim@gmail.com</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var nav = document.querySelector('.nav'), btn = document.querySelector('.nav-toggle');
+      if (!nav || !btn) return;
+      function set(o) { nav.classList.toggle('open', o); btn.setAttribute('aria-expanded', o ? 'true' : 'false'); }
+      btn.addEventListener('click', function () { set(!nav.classList.contains('open')); });
+      nav.addEventListener('click', function (e) { if (e.target.closest('nav a')) set(false); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var stage = document.getElementById('stage');
+      var browserEl = document.getElementById('browser');
+      var body = document.getElementById('browserBody');
+      var frame = document.getElementById('siteFrame');
+      var activate = document.getElementById('activate');
+      var chips = document.getElementById('chips');
+      var BASE_W = 1440;
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // Escala el sitio (1440px) para que quepa en el marco
+      function fit() {
+        var base = window.innerWidth <= 820 ? 1100 : BASE_W;      // en pantallas chicas se muestra el sitio más "cerca"
+        var k = body.clientWidth / base;
+        frame.style.width = base + 'px';
+        frame.style.height = (body.clientHeight / k) + 'px';
+        frame.style.transform = 'scale(' + k + ')';
+      }
+      fit();
+      if ('ResizeObserver' in window) new ResizeObserver(fit).observe(body);
+      else window.addEventListener('resize', fit);
+
+      // Efecto 3D suave mientras no se está explorando
+      stage.addEventListener('mousemove', function (e) {
+        if (reduce || body.classList.contains('live')) return;
+        var r = stage.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - 0.5;
+        var y = (e.clientY - r.top) / r.height - 0.5;
+        browserEl.style.transform = 'rotateY(' + (x * 5) + 'deg) rotateX(' + (-y * 4) + 'deg)';
+      });
+      stage.addEventListener('mouseleave', function () { browserEl.style.transform = ''; });
+
+      function go() { body.classList.add('live'); browserEl.style.transform = ''; }
+      activate.addEventListener('click', go);
+
+      // Accesos rápidos (requieren que el navegador permita leer el iframe)
+      function canRead() { try { return !!frame.contentDocument.body; } catch (e) { return false; } }
+      frame.addEventListener('load', function () { chips.style.display = canRead() ? '' : 'none'; });
+      chips.addEventListener('click', function (e) {
+        var btn = e.target.closest('.chip');
+        if (!btn || !canRead()) return;
+        var el = frame.contentDocument.querySelector(btn.dataset.target);
+        if (!el) return;
+        go();
+        frame.contentWindow.scrollTo({ top: el.offsetTop, behavior: 'smooth' });
+      });
+    })();
+  </script>
+
+</body>
+</html>
