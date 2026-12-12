@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="style.css">
   <script src="analytics.js"></script>
 </head>
-<body>
+<body class="case-lp">
 
   <!--
   ═══════════════════════════════════════════════════════════
@@ -44,11 +44,11 @@
       <div class="wrap">
         <a href="index.html#trabajos" class="back">← Todos los trabajos</a>
         <h1>La Polar</h1>
-        <p class="case-intro">Rediseño del e-commerce de La Polar: investigación y diseño de dos flujos clave, con una interfaz más sobria y clara para su público.</p>
+        <p class="case-intro">Rediseño del e-commerce de La Polar a partir de investigación con usuarias: qué les cuesta, dónde se pierden y cómo ordenar dos flujos clave, comprar un artículo en oferta y consultar el estado de cuenta.</p>
         <dl class="case-facts">
           <div><dt>Rol</dt><dd>UX Research y UI</dd></div>
           <div><dt>Año</dt><dd>2023–2024</dd></div>
-          <div><dt>Herramienta</dt><dd>Figma</dd></div>
+          <div><dt>Herramientas</dt><dd>Figma, Optimal Workshop</dd></div>
           <div><dt>Contexto</dt><dd>Proyecto personal, Coderhouse</dd></div>
         </dl>
       </div>
@@ -57,80 +57,189 @@
     <section class="case-block">
       <div class="wrap">
         <div class="gallery">
-          <figure class="wide"><div class="thumb"><img src="imagenes/lapolar-redisenio.jpg" alt="Home rediseñado del e-commerce de La Polar"></div><figcaption>Home rediseñado</figcaption></figure>
+          <figure class="wide lp-board"><div class="thumb"><img src="imagenes/lapolar-antes-despues.jpg" alt="Home original de La Polar junto al home rediseñado"></div><figcaption>Home original y home rediseñado</figcaption></figure>
         </div>
         <p style="margin-top:28px;display:flex;gap:20px;flex-wrap:wrap">
-          <a href="https://www.figma.com/design/EsaB0a737mHtNzVu7gCfzR/ENTREGA-FINAL-PROYECTO-DE-E-COMMERCE-LAPOLAR.CL-%2FCARLA-Z%C3%9A%C3%91IGA?node-id=1-2&t=5bMmIZxQ65Sz466Q-1" target="_blank" rel="noopener" class="link-arrow">Ver diseño final en Figma ↗</a>
-          <a href="https://www.figma.com/design/cvsYb174w7RHrhRxo1VpbY/RE-DISE%C3%91O-ECOMMERCE-LAPOLAR.CL?node-id=0-1&t=OAJw35levTQHHuhJ-1" target="_blank" rel="noopener" class="link-arrow">Parte 1: rediseño ↗</a>
-          <a href="https://www.figma.com/design/vqMIHnBeHSVJZJph2MxwEC/PRE-ENTREGA-II-UX%2FUI-AVANZADO-E-COMMERCE-LAPOLAR.CL?node-id=0-1&t=OAJw35levTQHHuhJ-1" target="_blank" rel="noopener" class="link-arrow">Parte 2: flujos ↗</a>
+          <a href="https://www.figma.com/design/EsaB0a737mHtNzVu7gCfzR/ENTREGA-FINAL-PROYECTO-DE-E-COMMERCE-LAPOLAR.CL-%2FCARLA-Z%C3%9A%C3%91IGA?node-id=1-2&t=5bMmIZxQ65Sz466Q-1" target="_blank" rel="noopener" class="link-arrow">Ver el proceso completo en Figma ↗</a>
+          <a href="https://www.figma.com/design/cvsYb174w7RHrhRxo1VpbY/RE-DISE%C3%91O-ECOMMERCE-LAPOLAR.CL?node-id=0-1&t=OAJw35levTQHHuhJ-1" target="_blank" rel="noopener" class="link-arrow">Prototipo de rediseño ↗</a>
+          <a href="https://www.figma.com/design/vqMIHnBeHSVJZJph2MxwEC/PRE-ENTREGA-II-UX%2FUI-AVANZADO-E-COMMERCE-LAPOLAR.CL?node-id=0-1&t=OAJw35levTQHHuhJ-1" target="_blank" rel="noopener" class="link-arrow">Flujos y wireframes ↗</a>
         </p>
       </div>
     </section>
 
+    <section class="lp-band">
+      <div class="wrap">
+        <p class="lp-eyebrow">El proceso en cifras</p>
+        <div class="lp-stats">
+          <div class="lp-stat"><b>20</b><span>personas encuestadas sobre su experiencia en lapolar.cl</span></div>
+          <div class="lp-stat"><b>23%</b><span>completó la ruta ideal para comprar un producto en oferta</span></div>
+          <div class="lp-stat"><b>31%</b><span>encontró de forma directa su estado de cuenta</span></div>
+          <div class="lp-stat"><b>2</b><span>flujos rediseñados y probados con un usuario</span></div>
+        </div>
+      </div>
+    </section>
+
     <section class="case-block">
+      <div class="wrap">
+        <nav class="lp-index" aria-label="Contenido del caso">
+          <a href="#reto">El reto</a><a href="#partida">Punto de partida</a><a href="#investigacion">Investigación</a><a href="#testing">Tree testing y card sorting</a><a href="#definicion">Definición</a><a href="#identidad">Identidad</a><a href="#solucion">Solución y testeo</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="case-block" id="reto">
       <div class="wrap case-grid">
         <div><span class="kicker">01</span><h2>El reto</h2></div>
         <div>
-          <p>Elegí el e-commerce de La Polar por lo mediático del caso de clientes sobre vestuario de marcas que no eran originales y el desprestigio que eso significó para la marca. Quise potenciar ciertas secciones y reforzar una imagen más cuidada.</p>
-          <p>La premisa del proyecto era identificar al menos dos tareas o flujos con inconvenientes para las usuarias: la búsqueda y selección de un artículo en oferta hasta concretar la compra, y el acceso a la información del estado de cuenta de la Tarjeta La Polar.</p>
+          <p class="lp-lead">Elegí el e-commerce de La Polar por lo mediático del caso de clientes sobre vestuario de marcas que no eran originales y el desprestigio que eso significó para la marca. Quise potenciar ciertas secciones y reforzar una imagen más cuidada.</p>
+          <p>La premisa era identificar al menos dos tareas o flujos con inconvenientes para las usuarias: la búsqueda y selección de un artículo en oferta hasta concretar la compra, y el acceso a la información del estado de cuenta de la Tarjeta La Polar.</p>
           <p>El público objetivo son mujeres profesionales de 25 a 38 años.</p>
         </div>
       </div>
     </section>
 
-    <section class="case-block">
+    <section class="case-block" id="partida">
       <div class="wrap case-grid">
-        <div><span class="kicker">02</span><h2>Entender el problema</h2></div>
+        <div><span class="kicker">02</span><h2>Punto de partida</h2></div>
         <div>
-          <p>[Completar: qué problemas encontraste en cada flujo y cómo los detectaste (revisión del sitio, comparación, entrevistas). Una captura anotada vale más que un párrafo.]</p>
-          <p>[Completar: 2 o 3 hallazgos concretos, por ejemplo «el menú de categorías ocupaba demasiado espacio».]</p>
+          <p>Antes de preguntar a nadie, revisé la plataforma actual y la comparé con otras tres tiendas de retail en tres aspectos: navegación, vocabulario y diseño.</p>
+          <div class="lp-rate"><span>Navegación <b>regular</b></span><span>Vocabulario <b>cumple</b></span><span class="bad">Diseño <b>insuficiente</b></span></div>
+          <div class="lp-cols">
+            <div class="lp-box"><h4>Fortaleza</h4><p>Acceso a ofertas y al Outlet Online.</p></div>
+            <div class="lp-box"><h4>Debilidad</h4><p>Cuesta encontrar tareas, sobre todo la información financiera, y faltan buscadores.</p></div>
+          </div>
+          <p>También documenté los puntos de contacto fuera del sitio, como los correos de solicitud y confirmación de compra, para ver la experiencia completa y no solo la pantalla.</p>
         </div>
       </div>
     </section>
 
-    <section class="case-block">
+    <section class="case-block tint" id="investigacion">
+      <div class="wrap case-grid">
+        <div><span class="kicker">03</span><h2>Investigación con usuarias</h2></div>
+        <div>
+          <p>Hice una encuesta cualitativa y cuantitativa a 20 personas para conocer cómo ven la imagen actual del e-commerce, qué les falla en la interfaz y dónde están sus puntos de dolor al comprar y al consultar información financiera.</p>
+          <div class="lp-stats three" style="margin:20px 0 26px">
+            <div class="lp-stat"><b>90%</b><span>se fija en el precio al comprar</span></div>
+            <div class="lp-stat"><b>75%</b><span>es clienta solo de forma ocasional</span></div>
+            <div class="lp-stat"><b>50%</b><span>calificó su experiencia de compra como «regular»</span></div>
+          </div>
+          <p><mark>La plataforma convence por precio, pero no genera fidelidad.</mark> Quienes tienen dudas sobre su tarjeta terminan llamando a un ejecutivo, y la mayoría desconoce los beneficios de la tarjeta, como Comisión Zero. En las compras online prefieren el despacho a domicilio, porque en el retiro en tienda hay falta de stock, lo que se traduce en reclamos.</p>
+          <div class="lp-persona">
+            <div class="who">Carolina Ledesma<small>30 años · Encargada de RR.HH. · Madre soltera, vive en Santiago Centro con su hija de 5 años</small></div>
+            <dl>
+              <div><dt>Quiere</dt><dd>Conseguir buenas ofertas sin gastar de más, manejar sus gastos con información oportuna de su tarjeta y ganar alguna recompensa por su buen comportamiento financiero.</dd></div>
+              <div><dt>Le frustra</dt><dd>Tener que elegir qué pagar a fin de mes y no poder darse gustos para ella.</dd></div>
+              <div><dt>Necesita</dt><dd>Navegar más rápido, idealmente desde el celular; comprar de forma más intuitiva y segura; seguir su compra activamente hasta la entrega; y acceder ágilmente a su estado de cuenta.</dd></div>
+            </dl>
+          </div>
+          <p>Con la persona y el mapa de empatía armé el mapa de trayectoria de su compra, de la búsqueda a la consulta financiera, para ver en qué punto se rompe la experiencia.</p>
+          <div class="lp-phases">
+            <div class="lp-phase"><h4>Buscar el producto</h4><p>«A primera vista, es confuso encontrar el buscador o las categorías».</p><em>Reordenar el home y dar protagonismo al menú de categorías.</em></div>
+            <div class="lp-phase"><h4>Decidir la compra</h4><p>«Se dilata el proceso, al no dar detalles precisos del producto».</p><em>Información breve y precisa, menos pasos antes de pagar.</em></div>
+            <div class="lp-phase"><h4>Seguir el pedido</h4><p>«Aún no se ha confirmado la compra de mi pedido…»</p><em>Avisos por correo en tiempo real, del pago a la entrega.</em></div>
+            <div class="lp-phase"><h4>Consultar la tarjeta</h4><p>«Se frustra la acción de revisar el estado de cuenta y se comunica con servicio al cliente».</p><em>Atajo directo a la información financiera al iniciar sesión.</em></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-block" id="testing">
+      <div class="wrap case-grid">
+        <div><span class="kicker">04</span><h2>Tree testing y card sorting</h2></div>
+        <div>
+          <p>Para confirmar esos puntos de dolor con datos, probé la arquitectura actual con dos tareas.</p>
+          <div class="lp-compare">
+            <div class="lp-box"><h4>Tarea 1 · Comprar en oferta</h4><p><b>13 personas</b> · 11 minutos</p>
+              <div class="lp-bar"><i class="ok" style="width:23%"></i><i class="no" style="width:77%"></i></div>
+              <div class="lp-legend"><span><i style="background:var(--ink)"></i>23% siguió la ruta ideal</span><span><i style="background:var(--accent)"></i>77% no logró la tarea</span></div>
+            </div>
+            <div class="lp-box"><h4>Tarea 2 · Encontrar el estado de cuenta</h4><p><b>9 personas</b> · 10 minutos</p>
+              <div class="lp-bar"><i class="ok" style="width:31%"></i><i class="no" style="width:62%"></i><i class="dv" style="width:7%"></i></div>
+              <div class="lp-legend"><span><i style="background:var(--ink)"></i>31% lo encontró directo</span><span><i style="background:var(--accent)"></i>62% falló</span><span><i style="background:#b9b2a4"></i>8% se desvió por completo</span></div>
+            </div>
+          </div>
+          <p>La plataforma ofrece buenos precios, pero a la hora de comprar <mark>la acción no se concreta de forma oportuna</mark>. Y <mark>el acceso a la información financiera no es directo</mark>, así que las usuarias terminan consultando por otras vías, como el call center.</p>
+          <p>Con card sorting en Optimal Workshop (9 personas, un abandono) vi cómo organizan la información. Reconocen y coinciden en Hogar, Deporte, Belleza y Servicio al Cliente, pero no en Computación, Ropa interior, Outlet Online ni Tarjeta La Polar. Además, hay un exceso de subcategorías, y la información de la tarjeta la buscan en Servicio al Cliente, que no la tiene como prioridad.</p>
+        </div>
+      </div>
+    </section>
+
+        <section class="lp-pull">
       <div class="wrap">
-        <div class="gallery two">
-          <figure class=""><div class="thumb"><img src="imagenes/lapolar-original.jpg" alt="Home original del e-commerce de La Polar"></div><figcaption>Home original de La Polar</figcaption></figure>
-          <figure class=""><div class="thumb"><img src="imagenes/lapolar-cuenta.jpg" alt="Pantalla de inicio de sesión rediseñada"></div><figcaption>Acceso al estado de cuenta, rediseñado</figcaption></figure>
-        </div>
+        <p class="lp-eyebrow">Hipótesis de diseño</p>
+        <blockquote>Si se hacen ciertos ajustes en la interfaz, con mayor orden y jerarquía de elementos, el sitio será más confiable para el usuario, lo que se traduciría en una experiencia de compra más ágil y una postventa fortalecida.</blockquote>
       </div>
     </section>
 
-    <section class="case-block">
+    <section class="case-block" id="definicion">
       <div class="wrap case-grid">
-        <div><span class="kicker">03</span><h2>Enfoque de diseño</h2></div>
+        <div><span class="kicker">05</span><h2>Definición</h2></div>
         <div>
-          <p>Antes de definir la interfaz, prototipé en baja fidelidad el home, el menú de categorías, la ficha de producto y la bolsa de compras.</p>
-          <p>[Completar: 3 decisiones clave en formato problema → decisión → por qué.]</p>
+          <p>Con los hallazgos armé un Lean UX Canvas, que ordenó objetivos, metas y la hipótesis que guió el rediseño.</p>
+          
+          <div class="lp-cols">
+            <div class="lp-box"><h4>Objetivos de la mejora</h4><ul><li>Fortalecer la imagen y la fidelización.</li><li>Mejorar la navegación y el acceso a la información financiera.</li><li>Agilizar el seguimiento de compra.</li><li>Pensar en una adaptación móvil a largo plazo.</li></ul></div>
+            <div class="lp-box"><h4>Metas de negocio planteadas</h4><ul><li>30% más de visitantes nuevos.</li><li>10% más de compras exitosas.</li><li>Menos consultas telefónicas al servicio al cliente.</li></ul><p class="lp-note">Son metas del canvas, no resultados medidos.</p></div>
+          </div>
+          <p>Con la matriz de valor y factibilidad prioricé lo que más importaba a las usuarias: mejorar la jerarquía del home, mostrar y categorizar los productos en oferta, sumar información detallada de cada artículo, integrar atajos a la información financiera, flexibilizar quién retira un pedido y agilizar el cruce de información entre pago y entrega. La app, la accesibilidad para baja visión y los auspicios quedaron para más adelante.</p>
+          <p>De ahí salieron dos flujos de tarea, con escenarios y usuarias hipotéticas:</p>
+          <div class="lp-cols">
+            <div class="lp-box"><h4>Flujo 1 · Comprar un artículo en oferta</h4><ol class="lp-steps"><li>Entra a lapolar.cl</li><li>Revisa el menú y busca categorías</li><li>Elige una categoría y un producto</li><li>Revisa el detalle del producto</li><li>Lo agrega a su bolsa</li><li>Completa sus datos y finaliza el pago</li></ol></div>
+            <div class="lp-box"><h4>Flujo 2 · Consultar el estado de cuenta</h4><ol class="lp-steps"><li>Entra a lapolar.cl</li><li>Inicia sesión</li><li>Elige «Tarjeta La Polar»</li><li>Entra a su cuenta privada de información financiera</li><li>Selecciona «Estado de cuenta»</li><li>Descarga el PDF y cierra sesión</li></ol></div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="case-block">
+        <section class="case-block">
       <div class="wrap">
         <div class="gallery">
-          <figure class="wide"><div class="thumb"><img src="imagenes/lapolar-wireframes.jpg" alt="Wireframes en baja fidelidad"></div><figcaption>Prototipado en baja: home, categorías, ficha de producto y bolsa</figcaption></figure>
+          <figure class="wide lp-board"><div class="thumb"><img src="imagenes/lapolar-fidelidad.jpg" alt="Wireframes en baja fidelidad junto a la interfaz final del acceso al estado de cuenta"></div><figcaption>De los wireframes (home, categorías, ficha de producto y bolsa) a la interfaz final</figcaption></figure>
         </div>
       </div>
     </section>
 
-    <section class="case-block">
+    <section class="case-block tint" id="identidad">
       <div class="wrap case-grid">
-        <div><span class="kicker">04</span><h2>La solución</h2></div>
+        <div><span class="kicker">06</span><h2>Identidad y sistema de diseño</h2></div>
+        <div>
+          <p>Antes de diseñar definí a quién le habla la marca. Con el círculo de oro: <b>qué</b> es, una empresa de retail y servicios financieros; <b>cómo</b>, poniendo al cliente al centro y anticipando sus necesidades; y <b>por qué</b>, para mejorar la vida de las personas con experiencias simples y acceso a productos de calidad. La matriz de voz la resumió en tres atributos: <b>de calidad, confiable y eficiente</b>, con un tono inspirador y amigable en lo comercial, y serio y directo en lo financiero.</p>
+          <div class="lp-swatches">
+            <div class="lp-sw"><i style="background:#FEFEFE"></i><b>Blanco</b><small>#FEFEFE</small></div>
+            <div class="lp-sw"><i style="background:#FA4242"></i><b>Rojo</b><small>#FA4242</small></div>
+            <div class="lp-sw"><i style="background:#797474"></i><b>Gris</b><small>#797474</small></div>
+            <div class="lp-sw"><i style="background:#4E4E4E"></i><b>Grafito</b><small>#4E4E4E</small></div>
+          </div>
+          <p>Elegí Roboto por su versatilidad, legibilidad y amplia familia de pesos.</p>
+          <div class="lp-type">
+            <div><i style="font-size:20px;font-weight:500">Título</i><small>H1 · 20 Medium</small></div>
+            <div><i style="font-size:16px;font-weight:300">Subtítulo</i><small>H2 · 16 Light</small></div>
+            <div><i style="font-size:18px;font-weight:400">Párrafo</i><small>P1 · 18 Regular</small></div>
+            <div><i style="font-size:14px;font-weight:500">BOTÓN</i><small>CTA · 14 Medium</small></div>
+          </div>
+          <p>Los botones que inician una acción tienen las esquinas muy redondeadas, para transmitir cercanía. Los de una transacción, como el pago o eliminar un producto del carrito, las tienen apenas redondeadas, para transmitir más seriedad. Los íconos son rellenos y pictográficos, pensados para que todas las personas los reconozcan.</p>
+          <div class="lp-btns"><span class="lp-btn r">Iniciar acción</span><span class="lp-btn s">Pagar</span><span class="lp-btn s off">Deshabilitado</span></div>
+          <p class="lp-note">Relleno #FA4242 habilitado y #FDC3C3 deshabilitado.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-block" id="solucion">
+      <div class="wrap case-grid">
+        <div><span class="kicker">07</span><h2>Solución y testeo</h2></div>
         <div>
           <p>Alineé la marca con una estética más sobria y limpia que la del sitio original: desaturé los elementos, ordené las secciones y las categorías, y dejé la fotografía de campaña como protagonista.</p>
-          <p>[Completar: pantallas finales de los dos flujos y versión móvil, si existe.]</p>
-          <a href="https://www.figma.com/design/EsaB0a737mHtNzVu7gCfzR/ENTREGA-FINAL-PROYECTO-DE-E-COMMERCE-LAPOLAR.CL-%2FCARLA-Z%C3%9A%C3%91IGA?node-id=1-2&t=5bMmIZxQ65Sz466Q-1" target="_blank" rel="noopener" class="link-arrow">Ver el proyecto final en Figma ↗</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="case-block">
-      <div class="wrap case-grid">
-        <div><span class="kicker">05</span><h2>Resultado y aprendizajes</h2></div>
-        <div>
-          <p>[Completar: qué lograste. Al ser un proyecto personal no hay datos reales de uso, así que cuenta qué validaste, qué limitaciones tuvo y qué probarías con usuarias reales.]</p>
+          <p>Iteré los dos flujos respecto de la entrega anterior. En el de compra sumé pasos alternativos, como eliminar productos del carrito, y una breve pantalla que explica cómo sigue el proceso hasta recibir el pedido, ya sea por despacho a domicilio o retiro en tienda. En el del estado de cuenta reduje pantallas para llegar más rápido a la información.</p>
+          <p>Con el prototipo terminado hice una sesión de testeo moderada por Zoom con un usuario de 28 años, de unos 17 minutos, para validar si los cambios respondían a lo que necesita, si los flujos de compra y pago son fáciles de encontrar y si el acceso a la información financiera resuelve su necesidad.</p>
+          <div class="lp-cols">
+            <div class="lp-box"><h4>Funcionó en la tarea 1</h4><p>La compra en «modo invitado» para clientes no frecuentes.</p></div>
+            <div class="lp-box"><h4>Funcionó en la tarea 2</h4><p>La confirmación inmediata del pago en el estado de cuenta, y la descarga por mes y año.</p></div>
+          </div>
+          <div class="lp-links">
+            <a href="https://www.figma.com/design/EsaB0a737mHtNzVu7gCfzR/ENTREGA-FINAL-PROYECTO-DE-E-COMMERCE-LAPOLAR.CL-%2FCARLA-Z%C3%9A%C3%91IGA?node-id=1-2&t=5bMmIZxQ65Sz466Q-1" target="_blank" rel="noopener" class="link-arrow">Ver el proceso completo en Figma ↗</a>
+            <a href="https://www.figma.com/proto/cvsYb174w7RHrhRxo1VpbY/RE-DISE%C3%91O-ECOMMERCE-LAPOLAR.CL?type=design&node-id=96-203&scaling=scale-down&page-id=0%3A1&mode=design" target="_blank" rel="noopener" class="link-arrow">Prototipo navegable: despacho a domicilio ↗</a>
+            <a href="https://www.figma.com/proto/cvsYb174w7RHrhRxo1VpbY/RE-DISE%C3%91O-ECOMMERCE-LAPOLAR.CL?type=design&node-id=1-1123&scaling=scale-down&page-id=0%3A1&mode=design" target="_blank" rel="noopener" class="link-arrow">Prototipo navegable: estado de cuenta ↗</a>
+          </div>
         </div>
       </div>
     </section>
